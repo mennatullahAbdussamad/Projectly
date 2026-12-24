@@ -2,8 +2,6 @@
 JS final project of Menna Mohammad, Marina Ashraf nd Marim Maher
 
 
-# Projectly
-A project discovery platform built with HTML, CSS and JavaScript.
 
 ## Features
 - Explore, search, filter and sort projects
