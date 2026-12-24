@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Projectly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Radio+Canada+Big:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/styleIndex.css">
+    <link rel="stylesheet" href="../Styles/pages.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true">▚</span><span
+                    class="brand-name">Projectly</span></a>
+            <button type="button" class="btn btn-ghost" id="menu-btn" aria-label="Toggle navigation menu"
+                aria-expanded="false">☰</button>
+            <nav class="nav-menu" aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions"><a href="auth.html" id="auth-link">Login / Sign Up</a>
+                <a href="profile.html" class="btn btn-ghost"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg> My Profile</a>
+                <a href="submit.html" class="btn btn-primary">Submit a Project</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-split">
+                <div>
+                    <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+                            <path d="M20 3v4" />
+                            <path d="M22 5h-4" />
+                            <path d="M4 17v2" />
+                            <path d="M5 18H3" />
+                        </svg> Interactive Startup Prototype</span>
+                    <h1 class="hero-title">Discover. Explore. Get Inspired.</h1>
+                    <p class="hero-text">Projectly is a home for designers, developers, and independent makers to share
+                        digital products, explore thoughtful case studies, and visit live creations around the web.</p>
+                    <form class="search" action="explore.html" role="search"><input class="search-input" type="search"
+                            name="q" placeholder="Search projects, tools, or creators..."
+                            aria-label="Search projects"><button class="btn btn-primary">Search</button></form>
+                    <div class="hero-actions"><a href="explore.html" class="btn btn-primary">Explore Projects →</a><a
+                            href="submit.html" class="btn btn-ghost">Share Your Work</a></div>
+                </div>
+                <div class="collage"><a class="panel big" href="project.html?id=lumina">
+                    <img class="card-img"
+                            src="../images/c.jpeg"
+                            alt="Lumina Design System"><b>Lumina Design System</b> <span class="badge">UI/UX
+                            Design</span></a>
+                    <a class="panel" href="explore.html"><b>1,480+</b><br>Curated Projects</a>
+                    <a class="panel" href="project.html?id=kinetix">
+                        <img class="card-img"
+                            src="../images/f.jpeg"
+                            alt="Kinetix Habit Tracker">Kinetix Mobile</a>
+                </div>
+            </div>
+        </section>
+        <section class="section ">
+            <div class="container">
+                <header class="section-head">
+                    <div>
+                        <h2 class="section-title">Featured Projects</h2>
+                        <p class="section-subtitle">Handpicked digital experiences from our global creator community.
+                        </p>
+                    </div><a href="explore.html" class="link-more">View all projects →</a>
+                </header>
+                <div class="grid grid-3" id="featured-grid"></div>
+            </div>
+        </section>
+        <section class="section ">
+            <div class="container">
+                <header class="section-head">
+                    <div>
+                        <h2 class="section-title">Explore Categories</h2>
+                        <p class="section-subtitle">Click any discipline to jump straight to its filtered project
+                            collection.</p>
+                    </div><a href="categories.html" class="link-more">All categories →</a>
+                </header>
+                <div class="grid grid-4" id="categories-grid"></div>
+            </div>
+        </section>
+        <section class="section week">
+            <div class="container panel week-grid">
+                <img class="card-img"
+                    src="../images/i.jpeg"
+                    alt="Forma Architectural Monograph">
+                <div>
+                    <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+                            <circle cx="12" cy="8" r="6" />
+                        </svg> Project of the Week</span>
+                    <h2 class="section-title">Forma Architectural Monograph</h2>
+                    <p>An interactive spatial archive featuring high-resolution blueprint overlays, WebGL floorplan
+                        transitions, and clean typographic essays.</p>
+                    <p><img class="avatar"
+                            src="" data-creator="Marcus Vance"
+                            alt=""> Created by Marcus Vance</p>
+                    <div class="actions"><a class="btn btn-primary" href="project.html?id=forma">View Case Study</a><a
+                            class="btn btn-ghost" href="https://example.com" target="_blank"
+                            rel="noopener noreferrer">Visit Website</a></div>
+                </div>
+            </div>
+        </section>
+        <section class="section ">
+            <div class="container">
+                <header class="section-head">
+                    <div>
+                        <h2 class="section-title">Latest Projects</h2>
+                        <p class="section-subtitle">Fresh submissions published by creators this week.</p>
+                    </div><a href="explore.html" class="link-more">Explore feed →</a>
+                </header>
+                <div class="grid grid-4" id="latest-grid"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer" id="about">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true">▚</span><span
+                        class="brand-name">Projectly</span></a>
+                <p class="footer-text">A curated creative project discovery platform built for designers, developers,
+                    and independent studios to showcase their best work and connect with curious visitors.</p>
+            </div>
+            <div>
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="explore.html">Explore Projects</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="submit.html">Submit a Project</a></li>
+                    <li><a href="profile.html">Creator Profile</a></li>
+                    <li><a href="auth.html">Login / Sign Up</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-title">Connect</h3>
+                <ul class="footer-links">
+                    <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright container">© 2026 Projectly. All rights reserved. · Interactive Prototype Demo</p>
+    </footer>
+    <script src="../Scripts/data.js"></script>
+    <script src="../Scripts/components.js"></script>
+    <script src="../Scripts/home.js"></script>
+</body>
+
+</html>

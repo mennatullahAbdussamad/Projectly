@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore | Projectly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Radio+Canada+Big:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/styleIndex.css">
+    <link rel="stylesheet" href="../Styles/pages.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true">▚</span><span
+                    class="brand-name">Projectly</span></a>
+            <button type="button" class="btn btn-ghost" id="menu-btn" aria-label="Toggle navigation menu"
+                aria-expanded="false">☰</button>
+            <nav class="nav-menu" aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html" aria-current="page">Explore</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions"><a href="auth.html" id="auth-link">Login / Sign Up</a>
+                <a href="profile.html" class="btn btn-ghost"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg> My Profile</a>
+                <a href="submit.html" class="btn btn-primary">Submit a Project</a>
+            </div>
+        </div>
+    </header>
+    <main>
+
+
+
+        <section class="page-head">
+            <div class="container">
+                <h1 class="page-title">Explore Amazing Projects</h1>
+                <p class="page-text">Filter by discipline, search for tools, and click any project to inspect its full
+                    details.</p>
+            </div>
+        </section>
+
+
+        <section class="toolbar" aria-label="Search and filters">
+            <div class="container">
+
+                <div class="toolbar-top">
+
+                    <form class="search" role="search">
+                        <span class="search-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.3-4.3" />
+                            </svg></span>
+                        <input class="search-input" type="search" id="explore-search" name="q"
+                            placeholder="Search by title, creator, or tool ..." aria-label="Search projects">
+                    </form>
+
+                    <div class="sort">
+                        <label for="sort-select">Sort by</label>
+                        <select id="sort-select" name="sort">
+                            <option value="newest">Newest first</option>
+                            <option value="oldest">Oldest first</option>
+                            <option value="popular">Most liked</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="filters" id="explore-filters">
+                    <button type="button" class="filter-btn is-active" data-category="all">All projects</button>
+                    <button type="button" class="filter-btn" data-category="Web Development">Web Development</button>
+                    <button type="button" class="filter-btn" data-category="UI/UX Design">UI/UX Design</button>
+                    <button type="button" class="filter-btn" data-category="Mobile Applications">Mobile
+                        Applications</button>
+                    <button type="button" class="filter-btn" data-category="Data Analytics">Data Analytics</button>
+                    <button type="button" class="filter-btn" data-category="Graphic Design">Graphic Design</button>
+                    <button type="button" class="filter-btn" data-category="AI & Machine Learning">AI &amp; Machine
+                        Learning</button>
+                    <button type="button" class="filter-btn" data-category="E-commerce">E-commerce</button>
+                    <button type="button" class="filter-btn" data-category="Other Creative Projects">Other Creative
+                        Projects</button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="results section">
+            <div class="container">
+
+                <p class="results-count" id="results-count" aria-live="polite">Showing 3 projects</p>
+
+                <div class="grid grid-3" id="explore-grid">
+
+                    <article class="card">
+                        <a class="card-link" href="project.html?id=lumina">
+                         
+                            <div class="card-top">
+                                <h3 class="card-title">Lumina Design System</h3>
+                                <span class="badge">UI/UX Design</span>
+                            </div>
+                            <p class="card-text">Multi-brand Figma and Tailwind token architecture for editorial web
+                                products.</p>
+                            <footer class="card-footer">
+                                <span class="card-creator">By Menna</span>
+                                <span class="card-likes"><svg class="icon filled" viewBox="0 0 24 24"
+                                        aria-hidden="true">
+                                        <path
+                                            d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                                    </svg> 600</span>
+                            </footer>
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <a class="card-link" href="project.html?id=veloce">
+                         
+                            <div class="card-top">
+                                <h3 class="card-title">Veloce AI Workspace</h3>
+                                <span class="badge">AI &amp; Machine Learning</span>
+                            </div>
+                            <p class="card-text">Visual prompt canvas and model evaluation suite for product teams.</p>
+                            <footer class="card-footer">
+                                <span class="card-creator">By Menna</span>
+                                <span class="card-likes"><svg class="icon filled" viewBox="0 0 24 24"
+                                        aria-hidden="true">
+                                        <path
+                                            d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                                    </svg> 248</span>
+                            </footer>
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <a class="card-link" href="project.html?id=kinetix">
+                          
+                            <div class="card-top">
+                                <h3 class="card-title">Kinetix Habit Tracker</h3>
+                                <span class="badge">Mobile Applications</span>
+                            </div>
+                            <p class="card-text">Calm iOS wellness companion with tactile daily streaks.</p>
+                            <footer class="card-footer">
+                                <span class="card-creator">By Menna</span>
+                                <span class="card-likes"><svg class="icon filled" viewBox="0 0 24 24"
+                                        aria-hidden="true">
+                                        <path
+                                            d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                                    </svg> 196</span>
+                            </footer>
+                        </a>
+                    </article>
+
+                </div>
+
+
+                <div class="empty" id="explore-empty" hidden>
+                    <h2 class="empty-title">No projects match your search</h2>
+                    <p class="empty-text">Try adjusting your keywords or clearing the active category filter to see all
+                        creative projects.</p>
+                    <button type="button" class="btn btn-ghost" id="reset-btn">Reset Filters</button>
+                </div>
+
+                <div class="load-more" id="load-more-wrap">
+                    <button type="button" class="btn btn-ghost" id="load-more-btn">Load More Projects</button>
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+    <footer class="site-footer" id="about">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true">▚</span><span
+                        class="brand-name">Projectly</span></a>
+                <p class="footer-text">A curated creative project discovery platform built for designers, developers,
+                    and independent studios to showcase their best work and connect with curious visitors.</p>
+            </div>
+            <div>
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="explore.html">Explore Projects</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="submit.html">Submit a Project</a></li>
+                    <li><a href="profile.html">Creator Profile</a></li>
+                    <li><a href="auth.html">Login / Sign Up</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-title">Connect</h3>
+                <ul class="footer-links">
+                    <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright container">© 2026 Projectly. All rights reserved. · Interactive Prototype Demo</p>
+    </footer>
+    <script src="../Scripts/data.js"></script>
+    <script src="../Scripts/components.js"></script>
+    <script src="../Scripts/explore.js"></script>
+</body>
+
+</html>
