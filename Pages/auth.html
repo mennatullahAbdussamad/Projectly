@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Projectly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Radio+Canada+Big:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/styleIndex.css">
+    <link rel="stylesheet" href="../Styles/pages.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true">▚</span><span
+                    class="brand-name">Projectly</span></a>
+            <button type="button" class="btn btn-ghost" id="menu-btn" aria-label="Toggle navigation menu"
+                aria-expanded="false">☰</button>
+            <nav class="nav-menu" aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions"><a href="auth.html" id="auth-link">Login / Sign Up</a>
+                <a href="profile.html" class="btn btn-ghost"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg> My Profile</a>
+                <a href="submit.html" class="btn btn-primary">Submit a Project</a>
+            </div>
+        </div>
+    </header>
+    <main>
+
+        <section class="section">
+            <div class="container narrow">
+                <div class="panel">
+                    <div class="filters tabs"><button type="button" class="filter-btn is-active"
+                            id="tab-login">Login</button>
+                        <button type="button" class="filter-btn" id="tab-signup">Sign up</button>
+                    </div>
+                    <h1 id="auth-title">Welcome back</h1>
+                    <p id="auth-sub">Sign in to manage your projects and saved collections.</p><button type="button"
+                        class="btn btn-ghost" id="google">Continue with Google</button>
+                    <p>or with email</p>
+                    <form class="form" id="auth-form" novalidate>
+                        <label id="name-wrap" hidden>Username <input name="username"></label>
+                        <label>Email <input type="email" name="email" required></label>
+                        <label>Password <input type="password" name="password" id="password" required
+                                minlength="6"></label>
+                        <label class="check"><input type="checkbox" id="show-pw"> Show password</label>
+                        <button type="button" class="link-more" id="forgot">Forgot password?</button><button
+                            class="btn btn-primary" id="auth-btn">Sign in</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer class="site-footer" id="about">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true">▚</span><span
+                        class="brand-name">Projectly</span></a>
+                <p class="footer-text">A curated creative project discovery platform built for designers, developers,
+                    and independent studios to showcase their best work and connect with curious visitors.</p>
+            </div>
+            <div>
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="explore.html">Explore Projects</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="submit.html">Submit a Project</a></li>
+                    <li><a href="profile.html">Creator Profile</a></li>
+                    <li><a href="auth.html">Login / Sign Up</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-title">Connect</h3>
+                <ul class="footer-links">
+                    <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright container">© 2026 Projectly. All rights reserved. · Interactive Prototype Demo</p>
+    </footer>
+    <script src="../Scripts/data.js"></script>
+    <script src="../Scripts/components.js"></script>
+    <script src="../Scripts/auth.js"></script>
+</body>
+
+</html>
