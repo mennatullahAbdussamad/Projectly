@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories | Projectly</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Radio+Canada+Big:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/styleIndex.css">
+    <link rel="stylesheet" href="../Styles/pages.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true">▚</span><span
+                    class="brand-name">Projectly</span></a>
+            <button type="button" class="btn btn-ghost" id="menu-btn" aria-label="Toggle navigation menu"
+                aria-expanded="false">☰</button>
+            <nav class="nav-menu" aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="categories.html" aria-current="page">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions"><a href="auth.html" id="auth-link">Login / Sign Up</a>
+                <a href="profile.html" class="btn btn-ghost"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg> My Profile</a>
+                <a href="submit.html" class="btn btn-primary">Submit a Project</a>
+            </div>
+        </div>
+    </header>
+    <main>
+
+
+
+        <section class="page-head">
+            <div class="container">
+                <h1 class="page-title">Browse by category</h1>
+                <p class="page-text">Select any discipline below to open its curated project collection in Explore.</p>
+            </div>
+        </section>
+
+
+        <section id="categories-list" class="section">
+            <div class="container">
+
+                <div class="grid grid-4" id="categories-grid">
+
+                    <a class="cat-card" href="explore.html?category=Web Development">
+                        <span class="cat-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <rect width="20" height="14" x="2" y="3" rx="2" />
+                                <line x1="8" x2="16" y1="21" y2="21" />
+                                <line x1="12" x2="12" y1="17" y2="21" />
+                            </svg></span>
+                        <h2 class="cat-name">Web Development</h2>
+                        <p class="cat-desc">Full-stack apps, portfolios, and developer tools.</p>
+                        <p class="cat-count">0 projects</p>
+                    </a>
+
+                    <a class="cat-card" href="explore.html?category=UI/UX Design">
+                        <span class="cat-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                                <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                                <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                                <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                                <path
+                                    d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+                            </svg></span>
+                        <h2 class="cat-name">UI/UX Design</h2>
+                        <p class="cat-desc">Design systems, prototypes, and case studies.</p>
+                        <p class="cat-count">1 project</p>
+                    </a>
+
+                    <a class="cat-card" href="explore.html?category=Mobile Applications">
+                        <span class="cat-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                                <path d="M12 18h.01" />
+                            </svg></span>
+                        <h2 class="cat-name">Mobile Applications</h2>
+                        <p class="cat-desc">iOS, Android, and cross-platform apps.</p>
+                        <p class="cat-count">1 project</p>
+                    </a>
+
+                    <a class="cat-card" href="explore.html?category=Data Analytics">
+                        <span class="cat-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <path d="M3 3v18h18" />
+                                <path d="M18 17V9" />
+                                <path d="M13 17V5" />
+                                <path d="M8 17v-3" />
+                            </svg></span>
+                        <h2 class="cat-name">Data Analytics</h2>
+                        <p class="cat-desc">Dashboards, data stories, and reports.</p>
+                        <p class="cat-count">0 projects</p>
+                    </a>
+
+                    <a class="cat-card" href="explore.html?category=Graphic Design">
+                        <span class="cat-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <path d="m9.06 11.9 8.07-8.06a2.85 2.85 0 1 1 4.03 4.03l-8.06 8.08" />
+                                <path
+                                    d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02z" />
+                            </svg></span>
+                        <h2 class="cat-name">Graphic Design</h2>
+                        <p class="cat-desc">Brand identities, posters, and typography.</p>
+                        <p class="cat-count">0 projects</p>
+                    </a>
+
+                    <a class="cat-card" href="explore.html?category=AI & Machine Learning">
+                        <span class="cat-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <path
+                                    d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                                <path
+                                    d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                                <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+                                <path d="M17.599 6.5a3 3 0 0 0 .399-1.375" />
+                                <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+                                <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+                                <path d="M19.938 10.5a4 4 0 0 1 .585.396" />
+                                <path d="M6 18a4 4 0 0 1-1.967-.516" />
+                                <path d="M19.967 17.484A4 4 0 0 1 18 18" />
+                            </svg></span>
+                        <h2 class="cat-name">AI &amp; Machine Learning</h2>
+                        <p class="cat-desc">Assistants, model playgrounds, and generative tools.</p>
+                        <p class="cat-count">1 project</p>
+                    </a>
+
+                    <a class="cat-card" href="explore.html?category=E-commerce">
+                        <span class="cat-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                                <path d="M3 6h18" />
+                                <path d="M16 10a4 4 0 0 1-8 0" />
+                            </svg></span>
+                        <h2 class="cat-name">E-commerce</h2>
+                        <p class="cat-desc">Storefronts and checkout flows.</p>
+                        <p class="cat-count">1 project</p>
+                    </a>
+
+                    <a class="cat-card" href="explore.html?category=Other Creative Projects">
+                        <span class="cat-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"
+                                aria-hidden="true">
+                                <path
+                                    d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+                                <path d="M9 18h6" />
+                                <path d="M10 22h4" />
+                            </svg></span>
+                        <h2 class="cat-name">Other Creative Projects</h2>
+                        <p class="cat-desc">Web audio, 3D art, and hybrid experiments.</p>
+                        <p class="cat-count">0 projects</p>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+    <footer class="site-footer" id="about">
+        <div class="container footer-grid">
+            <div><a href="index.html" class="brand"><span class="brand-logo" aria-hidden="true">▚</span><span
+                        class="brand-name">Projectly</span></a>
+                <p class="footer-text">A curated creative project discovery platform built for designers, developers,
+                    and independent studios to showcase their best work and connect with curious visitors.</p>
+            </div>
+            <div>
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="explore.html">Explore Projects</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="submit.html">Submit a Project</a></li>
+                    <li><a href="profile.html">Creator Profile</a></li>
+                    <li><a href="auth.html">Login / Sign Up</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="footer-title">Connect</h3>
+                <ul class="footer-links">
+                    <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="https://dribbble.com" target="_blank" rel="noopener noreferrer">Dribbble</a></li>
+                    <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright container">© 2026 Projectly. All rights reserved. · Interactive Prototype Demo</p>
+    </footer>
+    <script src="../Scripts/data.js"></script>
+    <script src="../Scripts/components.js"></script>
+    <script src="../Scripts/categories.js"></script>
+</body>
+
+</html>
